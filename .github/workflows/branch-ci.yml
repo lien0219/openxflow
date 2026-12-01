@@ -24,7 +24,7 @@ jobs:
     outputs:
       run-ci: ${{ steps.pr-ci.outputs.run-ci }}
     steps:
-      - uses: actions/github-script@v8
+      - uses: actions/github-script@v9
         id: pr-ci
         with:
           script: |
